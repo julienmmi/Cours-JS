@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini jeu - Mot de passe</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <div class="container">
+    <!-- Section Formulaire -->
+    <div class="form-section">
+      <div class="form-content">
+        <div class="logo">🔒 Mini Jeu</div>
+        
+        <h1>Créez votre mot de passe</h1>
+        <p class="subtitle">Testez la force de votre mot de passe</p>
+        
+        <form id="passwordForm">
+          <div class="form-group">
+            <label for="username">Nom d'utilisateur*</label>
+            <input type="text" id="username" placeholder="Entrez votre nom" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="password">Mot de passe*</label>
+            <div class="password-wrapper">
+              <input type="password" id="password" name="password" placeholder="Créez un mot de passe" autocomplete="off" required>
+              <button type="button" id="togglePassword" class="eye-button">
+                <img id="eyeIcon" src="oeil.svg" alt="Afficher/Masquer">
+              </button>
+            </div>
+            <small class="password-hint">Doit contenir au moins 8 caractères 1 symbole et 1 chiffre.</small>
+          </div>
+          
+          <!-- Barre de force de mot de passe -->
+          <div class="strength-container">
+            <div id="strengthBar">
+              <div id="strengthIndicator"></div>
+            </div>
+            <span id="strengthText" class="strength-text">Faible</span>
+          </div>
+          
+          <button type="submit" class="btn-submit">Créer le compte</button>
+          
+          <button type="button" id="autoFillPassword" class="btn-google">
+            <span class="google-icon">G</span> Auto-compléter
+          </button>
+        </form>
+        
+        <p class="login-link">Déjà un compte ? <a href="#" id="login-link">Se connecter</a></p>
+        
+        <div id="autoCompleteSuggestions">
+          💡 Suggestion : <span>minijeumdp123#?!</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Section Image/Témoignage -->
+    <div class="hero-section">
+      <div class="hero-content">
+        <h2>"Un mini-jeu parfait pour apprendre la sécurité des mots de passe"</h2>
+        <div class="testimonial">
+          <p class="author">Julien Rougerie</p>
+          <p class="role">Développeur Web, MMI 2025</p>
+          </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  <script src="app4.js"></script>
+</body>
+</html>
